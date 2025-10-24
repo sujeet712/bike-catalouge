@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.container {
+    background-color: #f0f0f0;
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr;
+    gap: 30px;
+
+}
+
+.img {
+    height: 300px;
+    margin: 10px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.card1 {
+    text-align: center;
+    height: 440px;
+    width: 330px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+@media screen and (min-width:576px) {
+    .container {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    }
+}
+
+@media screen and (min-width:1200px) {
+    .container {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}
